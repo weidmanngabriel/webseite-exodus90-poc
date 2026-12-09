@@ -15,9 +15,10 @@ Männer, die sich über Exodus 90 informieren, eine Gruppe finden, Erfahrungsber
 ## Seiten und Kernfeatures
 
 ### Startseite
-- Hero mit der bekannten Kernbotschaft „In 90 Tagen zu einem besseren Mann“
+- Bildgestützter Hero nach Designvariante B mit der Kernbotschaft „90 Tage für ein freieres, stärkeres Leben“
 - prominenter CTA „Finde deine Gruppe“
-- Einführung in Gebet, Askese und Bruderschaft
+- Bildgestützte Einführung unter „Drei Säulen. Ein Ziel.“ nach Designvariante A: Gebet, Askese und Bruderschaft ohne Icons oder Kartenrahmen
+- Reduzierte Etappen bis Ostern, ausgewähltes vorhandenes Zeugnis und FAQ
 - editorial aufgebaute Story-Sektionen statt rein technischer Kartenraster
 - Einstieg in Gruppensuche, Erfahrungen, Downloads und Netzwerk
 - Newsletter-Formular
@@ -63,7 +64,8 @@ Männer, die sich über Exodus 90 informieren, eine Gruppe finden, Erfahrungsber
 - wechselnde Abstände und visuelle Rhythmen statt gleichförmiger Moduloptik
 - ruhige, hochwertige Mikrointeraktionen statt auffälliger Animationen
 - gemeinsame Designlogik für Startseite und Unterseiten
-- keine pixelgenaue Kopie und keine Übernahme fremder Bildassets
+- keine pixelgenaue Kopie und keine Übernahme fremder Bildassets; eigene KI-generierte Motiv-Ausschnitte als lokale, austauschbare POC-Bilder
+- großflächige Fotografie, warmer Papiergrund und dunkle Kontrastflächen nach Variante B, Orange vor allem für CTAs; bildgestützte Säulen nach Variante A
 
 ## Nicht Bestandteil des POC
 

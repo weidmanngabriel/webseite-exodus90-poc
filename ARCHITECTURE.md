@@ -23,6 +23,8 @@ Website
 ├── kontakt.html
 ├── impressum.html
 ├── datenschutz.html
+├── assets/
+│   └── images/       (lokale WebP-Motive)
 ├── css/
 │   └── styles.css
 ├── js/
@@ -50,9 +52,9 @@ Alle Seiten verwenden dieselben visuellen Muster über `css/styles.css`:
 
 - Header und Hauptnavigation
 - Exodus-Logo/Badge-Motiv
-- orange Hero-/Akzentflächen
+- dunkle Hero-/Kontrastflächen mit lokalen WebP-Fotos auf der Startseite; Orange als dosierter Akzent
 - große Headlines und direkte CTAs
-- Inhaltsblöcke und Karten
+- redaktionelle Inhaltsblöcke, drei bildgestützte Säulen und native FAQ-Details auf der Startseite; Karten auf Unterseiten
 - Formulare
 - Footer
 
@@ -60,7 +62,7 @@ Die Wiederverwendung erfolgt bewusst über gemeinsame CSS-Klassen statt über ei
 
 ## Interaktivität
 
-JavaScript bleibt auf kleine UI-Funktionen begrenzt:
+JavaScript bleibt auf kleine UI-Funktionen begrenzt. FAQ-Akkordeons nutzen native HTML-Details ohne zusätzliches JavaScript:
 
 - mobile Navigation
 - rein visuelle Formularbestätigung im POC
