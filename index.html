@@ -3,111 +3,147 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Exodus 90 Deutschland – Proof of Concept">
+  <meta name="description" content="Exodus 90 – Gebet, Askese und Bruderschaft. Gemeinsam auf dem Weg zu einem Leben in größerer Freiheit.">
   <title>Exodus 90 Deutschland</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="landing">
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html" aria-label="Exodus 90 Startseite"><span class="logo-mark">EX90</span><span class="logo-word">EXODUS 90</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menü</button>
       <nav id="main-nav" class="main-nav" aria-label="Hauptnavigation">
-        <a aria-current="page" href="index.html">Exodus 90</a>
-        <a href="gruppen.html">Finde deine Gruppe</a>
+        <a href="#was-ist-exodus">Über Exodus 90</a>
+        <a href="#der-weg">Der Weg</a>
+        <a href="gruppen.html">Gruppen finden</a>
         <a href="erfahrungen.html">Erfahrungen</a>
-        <a href="downloads.html">Downloads</a>
-        <a href="kontakt.html">Kontakt</a>
+        <a href="#faq">FAQ</a>
         <a class="btn btn-small btn-orange" href="gruppen.html">Gruppe finden</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
+    <section class="landing-hero" aria-labelledby="hero-title">
+      <div class="container landing-hero-inner">
+        <p class="kicker">Exodus 90</p>
+        <h1 id="hero-title">90 Tage für ein freieres, stärkeres Leben.</h1>
+        <p class="landing-hero-copy">Exodus 90 ist eine geistliche Übung für Männer: Gebet, Askese und Bruderschaft – gemeinsam auf dem Weg zu Ostern.</p>
+        <div class="hero-actions">
+          <a class="btn btn-orange" href="gruppen.html">Jetzt Gruppe finden <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline-white" href="#was-ist-exodus">Mehr erfahren</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="was-ist-exodus" class="section pillar-section" aria-labelledby="pillars-title">
+      <div class="container">
+        <h2 id="pillars-title" class="pillar-heading">Drei Säulen. Ein Ziel.</h2>
+        <div class="pillar-grid">
+          <article class="pillar">
+            <img src="assets/images/gebet.webp" width="272" height="146" alt="Gefaltete Hände neben einer Bibel und einem Kreuz" loading="lazy" decoding="async">
+            <h3>Gebet</h3>
+            <p>Täglich Zeit mit Gott. Im Gebet wachsen und den eigenen Blick weiten.</p>
+          </article>
+          <article class="pillar">
+            <img src="assets/images/askese.webp" width="274" height="146" alt="Ein Mann wäscht sein Gesicht mit Wasser" loading="lazy" decoding="async">
+            <h3>Askese</h3>
+            <p>Bewusst verzichten, was dich bindet – und frei werden für das Wesentliche.</p>
+          </article>
+          <article class="pillar">
+            <img src="assets/images/bruderschaft.webp" width="272" height="146" alt="Männer im freundschaftlichen Gespräch" loading="lazy" decoding="async">
+            <h3>Bruderschaft</h3>
+            <p>Nicht allein, sondern mit Männern an deiner Seite – ehrlich, tragend, herausfordernd.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="der-weg" class="section section-black journey-section" aria-labelledby="journey-title">
+      <div class="container journey-layout">
         <div>
-          <p class="kicker">Exodus 90 Deutschland</p>
-          <h1>In 90 Tagen zu einem besseren Mann</h1>
-          <p class="hero-copy">Exodus 90 verbindet Gebet, Askese und Bruderschaft zu einem intensiven geistlichen Weg. Nicht als Einzelprojekt, sondern gemeinsam mit anderen Männern.</p>
-          <div class="hero-actions">
-            <a class="btn btn-orange" href="gruppen.html">Finde deine Gruppe</a>
-            <a class="btn btn-light" href="#was-ist-exodus">Mehr erfahren</a>
-          </div>
+          <p class="kicker">Dein Exodus</p>
+          <h2 id="journey-title" class="section-title">Der Weg<br>bis Ostern.</h2>
+          <p>Ein geistlicher Weg mit klarer Ausrichtung: wachsen im Gebet, in der Freiheit und in der Gemeinschaft – hin zur Auferstehung.</p>
         </div>
-        <div class="hero-badge" aria-label="Exodus 90 – Ninety Days">
-          <strong>Exodus 90</strong>
-          <span>90 Tage · gemeinsam gehen</span>
+        <ol class="journey-steps" aria-label="Etappen bis Ostern">
+          <li>
+            <span class="journey-node" aria-hidden="true">01</span>
+            <h3>Start</h3>
+            <p><time datetime="2027-01-11">11. Januar 2027</time></p>
+          </li>
+          <li>
+            <span class="journey-node" aria-hidden="true">02</span>
+            <h3>Der Weg</h3>
+            <p>76 Tage im Jahr 2027</p>
+          </li>
+          <li>
+            <span class="journey-node" aria-hidden="true">03</span>
+            <h3>Ostern</h3>
+            <p><time datetime="2027-03-28">28. März 2027</time></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="group-invitation" aria-labelledby="group-title">
+      <div class="group-photo">
+        <img src="assets/images/weg.webp" width="433" height="260" alt="Ein Gipfelkreuz vor einer weiten Berglandschaft" loading="lazy" decoding="async">
+      </div>
+      <div class="group-invitation-copy">
+        <p class="kicker">Gruppen finden</p>
+        <h2 id="group-title" class="section-title">Geh den Weg<br>nicht allein.</h2>
+        <p>Finde eine Exodus-90-Gruppe in deiner Nähe oder starte selbst eine – mit Freunden, in deiner Pfarrei oder Gemeinde.</p>
+        <div class="hero-actions">
+          <a class="btn btn-orange" href="gruppen.html">Jetzt Gruppe finden <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="kontakt.html">Eigene Gruppe gründen</a>
         </div>
       </div>
     </section>
 
-    <section id="was-ist-exodus" class="section editorial-intro">
-      <div class="container editorial-grid">
-        <div class="editorial-copy">
-          <p class="kicker">Die Herausforderung</p>
-          <h2 class="section-title">Ein Weg in größere Freiheit.</h2>
-          <p>Der Name erinnert an den Auszug Israels aus Ägypten. Im Mittelpunkt steht die Frage, welche Gewohnheiten und Bindungen heute Freiheit kosten – und wie Gebet, Verzicht und verlässliche Gemeinschaft helfen können, sie neu zu ordnen.</p>
+    <section class="section section-black testimony-band" aria-labelledby="testimony-title">
+      <div class="container testimony-layout">
+        <div>
+          <p class="kicker">Erfahrungen</p>
+          <h2 id="testimony-title" class="section-title">Was sich verändert.</h2>
+          <a class="text-link" href="erfahrungen.html">Erfahrungen lesen →</a>
         </div>
-        <div class="editorial-statements">
-          <article class="statement-card">
-            <span>Gebet</span>
-            <strong>Raum schaffen, um Gott wieder zuzuhören.</strong>
-          </article>
-          <article class="statement-card">
-            <span>Askese</span>
-            <strong>Trainieren, Nein zu sagen, wenn es darauf ankommt.</strong>
-          </article>
-          <article class="statement-card">
-            <span>Bruderschaft</span>
-            <strong>Nicht allein kämpfen, sondern verbindlich gemeinsam gehen.</strong>
-          </article>
+        <figure>
+          <blockquote><p>„Er war einfach da.“</p></blockquote>
+          <figcaption>Theresa Schadt, Ehefrau eines Exodus-Bruders</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq-section" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div>
+          <p class="kicker">FAQ</p>
+          <h2 id="faq-title" class="section-title">Häufige<br>Fragen.</h2>
+          <p>Das Wichtigste zu Exodus 90, kurz und klar.</p>
+        </div>
+        <div class="faq-list">
+          <details><summary>Was ist Exodus 90 genau?</summary><p>Eine geistliche Übung, die Gebet, Askese und Bruderschaft verbindet. Der Name erinnert an den Auszug Israels aus Ägypten.</p></details>
+          <details><summary>Für wen ist Exodus 90 gedacht?</summary><p>Das Programm richtet sich an erwachsene Männer, die ihren Glauben und ihre persönliche Freiheit vertiefen möchten. Auch Männer, die nicht katholisch sind, können teilnehmen.</p></details>
+          <details><summary>Wo finde ich Informationen zum Ablauf?</summary><p>Die offizielle <a href="https://exodus90.com/">Exodus-Website</a> und die <a href="downloads.html">Materialien des Netzwerks</a> bieten weitere Informationen.</p></details>
+          <details><summary>Wie finde ich eine Gruppe?</summary><p>Über die <a href="gruppen.html">Gruppensuche</a> oder über unseren <a href="kontakt.html">Kontakt</a> kannst du dich nach einer Gruppe erkundigen oder eine eigene anstoßen.</p></details>
         </div>
       </div>
     </section>
 
-    <section class="section section-white">
+    <section class="closing-invitation" aria-labelledby="closing-title">
+      <div class="container closing-copy">
+        <h2 id="closing-title" class="section-title">Bist du bereit?</h2>
+        <p>Gebet, Askese und Bruderschaft – für ein Leben mit mehr Tiefe, Freiheit und Gott.</p>
+        <a class="btn btn-orange" href="gruppen.html">Jetzt Gruppe finden <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="resource-band" aria-label="Weitere Informationen">
       <div class="container">
-        <p class="kicker">Ein einfacher Rahmen</p>
-        <h2 class="section-title">Drei Säulen. Ein klarer Rhythmus.</h2>
-        <p class="lead">Die Struktur ist bewusst konkret. Sie soll nicht beeindrucken, sondern dabei helfen, Gebet, Disziplin und Gemeinschaft im Alltag verbindlich zu leben.</p>
-        <div class="three-grid">
-          <article class="feature"><span class="num">01</span><h3>Gebet</h3><p>Tägliche geistliche Zeit, Schrift und Stille geben dem Weg seine Richtung.</p></article>
-          <article class="feature"><span class="num">02</span><h3>Askese</h3><p>Konkreter Verzicht schafft Abstand zu Gewohnheiten und trainiert Selbstführung.</p></article>
-          <article class="feature"><span class="num">03</span><h3>Bruderschaft</h3><p>Eine kleine Gruppe sorgt für Austausch, Verbindlichkeit und gegenseitige Unterstützung.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-black">
-      <div class="container">
-        <div class="split">
-          <div class="action-panel">
-            <p class="kicker">Gemeinsam statt allein</p>
-            <h2 class="section-title">Finde deine Gruppe.</h2>
-            <p>Die Gruppenstruktur gehört zum Kern von Exodus 90. Auf der eigenen Unterseite findest du den Einstieg in die Gruppensuche und später die Karte.</p>
-            <div class="hero-actions"><a class="btn btn-orange" href="gruppen.html">Zur Gruppensuche</a></div>
-          </div>
-          <div class="map-placeholder"><div><strong>Karte folgt</strong><span>Im POC bleibt die echte Standortsuche bewusst ein Platzhalter.</span></div></div>
-        </div>
-        <div class="metrics" aria-label="Exodus 90 in Kürze">
-          <div class="metric"><strong>90</strong><span>Tage mit bewusstem Fokus</span></div>
-          <div class="metric"><strong>3</strong><span>Säulen: Gebet, Askese, Bruderschaft</span></div>
-          <div class="metric"><strong>1</strong><span>Weg, den du nicht allein gehst</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <p class="kicker">Weitergehen</p>
-        <h2 class="section-title">Erfahrungen, Materialien und Netzwerk.</h2>
-        <p class="lead">Die wichtigsten Inhalte der deutschen Seite bleiben eigenständige Bereiche und sind von hier aus direkt erreichbar.</p>
-        <div class="link-grid">
-          <a class="link-card" href="erfahrungen.html"><div><h3>Erfahrungen</h3><p>Einordnung und Links zu den vorhandenen persönlichen Zeugnissen.</p></div><span>Erfahrungen lesen →</span></a>
-          <a class="link-card" href="downloads.html"><div><h3>Downloads</h3><p>Materialien und weiterführende Dokumente an einem eigenen Ort.</p></div><span>Downloads öffnen →</span></a>
-          <a class="link-card" href="netzwerk.html"><div><h3>Netzwerk Exodus</h3><p>Informationen rund um das Netzwerk hinter der deutschen Seite.</p></div><span>Mehr erfahren →</span></a>
-        </div>
+        <a href="downloads.html">Materialien und Downloads <span aria-hidden="true">→</span></a>
+        <a href="netzwerk.html">Über Netzwerk Exodus <span aria-hidden="true">→</span></a>
+        <a href="kontakt.html">Kontakt <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -127,7 +163,7 @@
 
     <section class="contact-band">
       <div class="container split">
-        <div><p class="kicker">Nimm Kontakt mit uns auf</p><h2 class="section-title">Du hast Fragen?</h2><p>Wie auf der bestehenden Website bleibt der Kontakt direkt und unkompliziert. Im POC wird noch nichts an ein Backend übertragen.</p></div>
+        <div><p class="kicker">Nimm Kontakt mit uns auf</p><h2 class="section-title">Du hast Fragen?</h2><p>Wir helfen dir bei Fragen zu Exodus 90, zur Gruppensuche oder zur Gründung einer eigenen Gruppe.</p></div>
         <form data-demo-form>
           <div class="form-grid">
             <label>E-Mail<input type="email" required></label>
@@ -143,7 +179,7 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div><a class="logo" href="index.html"><span class="logo-mark">EX90</span><span class="logo-word">EXODUS 90</span></a><p class="footer-note">POC für einen technisch schlanken Relaunch der deutschen Exodus-90-Seite.</p></div>
+      <div><a class="logo" href="index.html"><span class="logo-mark">EX90</span><span class="logo-word">EXODUS 90</span></a><p class="footer-note">Netzwerk Exodus · Deutschland, Österreich und die Schweiz.</p></div>
       <div><h4>Exodus 90</h4><div class="footer-links"><a href="netzwerk.html">Über Netzwerk Exodus</a><a href="kontakt.html">Kontakt</a><a href="downloads.html">Downloads</a><a href="https://exodus90.com/">Exodus90.com</a></div></div>
       <div><h4>Rechtliches</h4><div class="footer-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></div>
     </div>
