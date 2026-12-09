@@ -539,10 +539,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .pillar p { margin: 0; max-width: 32ch; color: #514d46; font-size: 1.05rem; }
 .journey-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(36px,6vw,92px); align-items: center; }
 .journey-layout > div > p:not(.kicker) { max-width: 400px; color: #ded8ce; }
-.journey-steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; list-style: none; padding: 0; margin: 0; position: relative; text-align: center; }
-.journey-steps::before { content: ""; height: 1px; background: linear-gradient(90deg,#a39a8b,var(--orange)); position: absolute; top: 28px; left: 16%; right: 16%; }
+.journey-steps { --step-gap: 22px; --node-size: 56px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--step-gap); list-style: none; padding: 0; margin: 0; position: relative; text-align: center; }
+.journey-steps::before { content: ""; height: 2px; background: linear-gradient(90deg,#a39a8b,var(--orange)); position: absolute; top: calc(var(--node-size) / 2 - 1px); left: calc((100% - 2 * var(--step-gap)) / 6); right: calc((100% - 2 * var(--step-gap)) / 6); }
 .journey-steps li { position: relative; }
-.journey-node { width: 56px; height: 56px; display: grid; place-items: center; margin: 0 auto 15px; border-radius: 50%; color: var(--white); background: #504940; font-weight: 750; }
+.journey-node { width: var(--node-size); height: var(--node-size); display: grid; place-items: center; margin: 0 auto 15px; border-radius: 50%; color: var(--white); background: #504940; }
+.journey-node svg { width: 52%; height: 52%; display: block; }
 .journey-steps li:last-child .journey-node { background: var(--orange); color: #211f1d; }
 .journey-steps h3 { margin: 0 0 5px; font-size: 1.3rem; line-height: 1.2; }
 .journey-steps p { color: #ded8ce; margin: 0; font-size: .92rem; }
@@ -597,15 +598,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .landing-hero::after { background: linear-gradient(0deg,#211f1d 0%,#211f1d 30%,rgba(33,31,29,.92) 45%,rgba(33,31,29,.2) 75%,transparent 100%); }
   .landing-hero h1 { font-size: clamp(2.75rem,11vw,3.8rem); text-wrap: initial; }
   .landing-hero-copy { font-size: 1.03rem; margin-top: 18px; }
-  .pillar-grid { grid-template-columns: 1fr; gap: 34px; }
-  .pillar p { max-width: none; }
-  .pillar-heading { text-align: left; }
-  .journey-steps { grid-template-columns: 1fr; gap: 23px; text-align: left; }
-  .journey-steps::before { top: 26px; bottom: 26px; left: 26px; width: 1px; height: auto; right: auto; }
-  .journey-steps li { display: grid; grid-template-columns: 54px 1fr; column-gap: 17px; align-items: center; }
-  .journey-node { width: 52px; height: 52px; margin: 0; grid-row: 1 / 3; }
-  .journey-steps h3 { margin: 0; align-self: end; }
-  .journey-steps p { align-self: start; }
+  .landing .section.pillar-section, .landing .section.journey-section { padding-block: 36px; }
+  .pillar-section .container { width: calc(100% - 32px); }
+  .pillar-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(8px,2.4vw,16px); }
+  .pillar { min-width: 0; }
+  .pillar img { aspect-ratio: 1.4; width: 100%; }
+  .pillar h3 { font-size: clamp(.8rem,3.55vw,1.2rem); margin: 10px 0 5px; letter-spacing: -.025em; overflow-wrap: anywhere; hyphens: auto; }
+  .pillar p { max-width: none; font-size: clamp(.875rem,2.8vw,1rem); line-height: 1.4; overflow-wrap: break-word; hyphens: auto; }
+  .pillar-heading { font-size: clamp(1.7rem,6.6vw,2.35rem); margin-bottom: 22px; text-align: center; }
+  .journey-layout { gap: 24px; }
+  .journey-layout .section-title { font-size: clamp(1.95rem,7.2vw,2.8rem); margin-bottom: 10px; }
+  .journey-layout .section-title br { display: none; }
+  .journey-layout > div > p:not(.kicker) { margin: 0; font-size: .95rem; line-height: 1.45; }
+  .journey-steps { --step-gap: 10px; --node-size: 44px; }
+  .journey-node { margin-bottom: 9px; }
+  .journey-steps h3 { font-size: clamp(.95rem,3.8vw,1.15rem); margin-bottom: 4px; }
+  .journey-steps p { font-size: .875rem; line-height: 1.35; overflow-wrap: break-word; hyphens: auto; }
   .group-invitation { grid-template-columns: 1fr; }
   .group-photo { min-height: 0; }
   .group-photo img { height: auto; aspect-ratio: 1.65; }

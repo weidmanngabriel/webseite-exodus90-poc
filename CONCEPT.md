@@ -18,7 +18,7 @@ Männer, die sich über Exodus 90 informieren, eine Gruppe finden, Erfahrungsber
 - Bildgestützter Hero nach Designvariante B mit der Kernbotschaft „90 Tage für ein freieres, stärkeres Leben“
 - prominenter CTA „Finde deine Gruppe“
 - Bildgestützte Einführung unter „Drei Säulen. Ein Ziel.“ nach Designvariante A: Gebet, Askese und Bruderschaft ohne Icons oder Kartenrahmen
-- Reduzierte Etappen bis Ostern, ausgewähltes vorhandenes Zeugnis und FAQ
+- Reduzierte horizontale Etappen bis Ostern mit drei Symbolen (Flagge, Kalender, Sonnenaufgang), ausgewähltes vorhandenes Zeugnis und FAQ
 - editorial aufgebaute Story-Sektionen statt rein technischer Kartenraster
 - Einstieg in Gruppensuche, Erfahrungen, Downloads und Netzwerk
 - Newsletter-Formular
@@ -86,5 +86,5 @@ Männer, die sich über Exodus 90 informieren, eine Gruppe finden, Erfahrungsber
 - klare visuelle Hierarchie ohne visuelle Schwere
 - wenige, eindeutige Handlungsaufforderungen
 - Gestaltung soll emotional und hochwertig wirken, nicht nur funktional
-- mobile Nutzung als gleichwertiger Standard
+- mobile Nutzung als gleichwertiger Standard: die drei bildgestützten Säulen und die drei Oster-Etappen bleiben auch auf schmalen Bildschirmen nebeneinander; kurze Texte und kompakte Abstände
 - technische Komplexität nur dort einsetzen, wo sie echten Nutzen bringt
